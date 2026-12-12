@@ -467,7 +467,6 @@ a.ls-r:hover .ls-go{color:var(--txt);transform:translateX(2px)}
 .ls-icon{display:block;overflow:hidden;width:64px;height:64px;border-radius:15px;background:var(--ls-tile);box-shadow:0 0 0 1px rgba(0,0,0,.06),0 8px 16px -10px rgba(0,0,0,.35)}
 .ls-icon img{display:block;width:100%;height:100%;object-fit:contain}
 .ls-icon--pad{padding:12px}
-.ls-icon--letter{display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;letter-spacing:-.03em;color:#111}
 .ls-icon--bleed{background:transparent;box-shadow:0 8px 16px -10px rgba(0,0,0,.35)}
 .ls-cover,.ls-poster,.ls-ph,.ls-icon,.ls-round,.ls-land{transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
 a.ls-r:hover .ls-cover,a.ls-r:hover .ls-poster,a.ls-r:hover .ls-ph,a.ls-r:hover .ls-icon,a.ls-r:hover .ls-land,a.ls-r:hover .ls-round{transform:translateY(-3px)}

@@ -87,7 +87,14 @@ def render(items):
 
 
 def main():
-    items = entries(fetch(FEED))
+    raw = fetch(FEED)
+    root = ET.fromstring(raw)
+    all_items = list(root.iter('item'))
+    print('Feed items: %d' % len(all_items))
+    for it in all_items[:12]:
+        print('  %s | watched=%s | %s' % (it.findtext('pubDate'), it.findtext('lb:watchedDate', namespaces=NS), (it.findtext('title') or '').strip()))
+    items = entries(raw)
+    print('Showing: ' + ', '.join('%s (%s)' % (e['title'], e['date']) for e in items))
     if not items:
         print('No diary entries found; leaving the partial unchanged.')
         return 0
